@@ -21,7 +21,7 @@ TOTAL_PRESSURE = 9.0 / 8.0
 
 def ideal_fields(x):
     """
-    Computes ideal MHD filed components B_y, Bz, and p on [0,1]
+    Computes ideal MHD fields components B_y, Bz, and p on [0,1]
     """
     x = np.asarray(x, dtype=np.float64)
     if np.any(~np.isfinite(x)) or np.any((x < 0.0) | (x > PLASMA_EDGE)):
