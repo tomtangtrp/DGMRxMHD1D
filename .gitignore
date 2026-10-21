@@ -1,0 +1,72 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local editor, assistant, and credential state
+.DS_Store
+.idea/
+.vscode/
+.codex/
+.agents/
+.aws/
+.env
+.env.*
+!.env.example
+
+# Regenerated computation output; committed benchmark inputs belong elsewhere.
+/Output/
+/ParallelOutput/
+/output/
+/results/
+/experiments/*/results/
+/oldsrc/legacy/data/
+/oldsrc/legacy/SPECTestCases/
+/oldsrc/legacy/Output/
+/oldsrc/legacy/root_pycache/
+/oldsrc/legacy/tests_pycache/
+/oldsrc/legacy/root.DS_Store
+
+# LaTeX intermediates, retaining source figures and existing reference PDFs
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# Track only my implementation and its dedicated tests and CI.
+/*
+!/.gitignore
+!/src/
+
+# Allow only my profile tests.
+/tests/*
+!/tests/
+!/tests/test_generate_profile.py
+
+# Allow only my profile CI workflow.
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/profile-ci.yml
