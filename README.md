@@ -85,8 +85,7 @@ force-balance errors.
 
 ## AI-use acknowledgment
 
-OpenAI's ChatGPT and Codex assisted with portions of the JAX/Optimistix
-implementation, code refactoring, documentation, and validation scripts.
-AI assistance is part of the development process; responsibility for reviewing
-the code, validating the numerical results, and interpreting the science
-remains with the project author.
+All source code in this project was originally written by **Rongping Tang**.
+**GPT6-Astra** subsequently assisted with improvements to the JAX implementation
+and overall code refinement. Rongping Tang remains responsible for reviewing
+the changes, validating the numerical results, and interpreting the science.
