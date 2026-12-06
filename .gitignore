@@ -58,6 +58,7 @@ dist/
 /*
 !/.gitignore
 !/README.md
+!/requirements.txt
 !/src/
 
 # Shared readers for saved solver fields and diagnostics.
@@ -76,9 +77,10 @@ dist/
 !/tests/test_generate_profile.py
 !/tests/src/
 
-# Allow only my profile CI workflow.
+# Allow the profile and reviewed-checkout CI workflows.
 !/.github/
 /.github/*
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/profile-ci.yml
+!/.github/workflows/readme-check.yml

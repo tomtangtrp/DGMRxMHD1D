@@ -1,0 +1,8 @@
+# Dependencies for the README examples and focused integration tests.
+numpy>=1.26
+pandas>=2.1
+h5py>=3.10
+matplotlib>=3.8
+jax>=0.4.38,!=0.7.0,!=0.7.1,<0.13
+optimistix>=0.1.0,<0.2
+pytest>=8.3,<10

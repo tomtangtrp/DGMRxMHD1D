@@ -20,10 +20,8 @@ Use Python 3.11 or newer. From the repository root:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install \
-  "numpy>=1.26" "pandas>=2.1" "h5py>=3.10" "matplotlib>=3.8" \
-  "jax>=0.4.38,!=0.7.0,!=0.7.1,<0.13" "optimistix>=0.1.0,<0.2" \
-  "pytest>=8.3,<10"
+python -m pip install -r requirements.txt
+python -m pip check
 ```
 
 Run the following commands from the checkout root. CPU execution is sufficient
@@ -82,6 +80,19 @@ output, plotting, and CLI archives. A separate comparison with `jaxspec_ai`
 runs when that reference package is available and is otherwise skipped.
 Numerical convergence checks distinguish algebraic residuals from finite-DG
 force-balance errors.
+
+[README check](https://github.com/tomtangtrp/DGMRxMHD1D/actions/workflows/readme-check.yml)
+runs on every push and pull request, and can also be started manually from the
+Actions tab. Each job uses a fresh Ubuntu checkout and virtual environment with
+Python 3.11 or 3.13, installs `requirements.txt`, checks dependency consistency,
+executes the generate/solve/plot commands above, and runs the focused tests with
+CPU JAX, float64, and noninteractive plotting. A standalone checkout is expected
+to pass four tests and skip the optional AI-reference comparison.
+
+Each run saves the generated profile, solution archive, plot, solver report,
+installed dependency versions, and JUnit test report as downloadable artifacts
+for 14 days. These checks validate the documented checkout workflow; analytic
+adjoints and Jacobian convergence studies remain outside their scope.
 
 ## AI-use acknowledgment
 
