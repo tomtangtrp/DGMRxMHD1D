@@ -54,15 +54,27 @@ dist/
 *.toc
 *.vrb
 
-# Track only my implementation and its dedicated tests and CI.
+# Track my implementation, documentation, and selected supporting files.
 /*
 !/.gitignore
+!/README.md
 !/src/
 
-# Allow only my profile tests.
+# Shared readers for saved solver fields and diagnostics.
+!/tools/
+/tools/*
+!/tools/__init__.py
+!/tools/plotting/
+/tools/plotting/*
+!/tools/plotting/__init__.py
+!/tools/plotting/plot_equilibrium.py
+!/tools/plotting/plot_jax_diagnostics.py
+
+# Allow my profile tests and reviewed solver integration tests.
 /tests/*
 !/tests/
 !/tests/test_generate_profile.py
+!/tests/src/
 
 # Allow only my profile CI workflow.
 !/.github/
