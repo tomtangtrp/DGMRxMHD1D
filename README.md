@@ -1,5 +1,7 @@
 # DGMRxMHD 1D
 
+[![README check](https://github.com/tomtangtrp/DGMRxMHD1D/actions/workflows/readme-check.yml/badge.svg?branch=main&event=push)](https://github.com/tomtangtrp/DGMRxMHD1D/actions/workflows/readme-check.yml)
+
 A one-dimensional Cartesian multi-region relaxed MHD equilibrium solver using
 nodal interior-penalty discontinuous Galerkin methods, JAX, and Optimistix.
 The model includes plasma regions and a final vacuum region. The implementation
