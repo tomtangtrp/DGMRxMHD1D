@@ -61,6 +61,18 @@ dist/
 !/requirements.txt
 !/src/
 
+# SPEC cross-code verification sources and fixed inputs.
+!/examples/
+/examples/*
+!/examples/spec/
+/examples/spec/*
+!/examples/spec/README.md
+!/examples/spec/generate_spec_comparison.py
+!/examples/spec/inputs/
+/examples/spec/inputs/*
+!/examples/spec/inputs/*.sp
+!/examples/spec/inputs/PreSPEC_nvol=5_id=18.csv
+
 # Shared readers for saved solver fields and diagnostics.
 !/tools/
 /tools/*
@@ -70,6 +82,7 @@ dist/
 !/tools/plotting/__init__.py
 !/tools/plotting/plot_equilibrium.py
 !/tools/plotting/plot_jax_diagnostics.py
+!/tools/plotting/plot_spec_comparison.py
 
 # Allow my profile tests and reviewed solver integration tests.
 /tests/*

@@ -73,6 +73,11 @@ remain future work.
 
 ## Validation
 
+The [SPEC cross-code verification example](examples/spec/README.md) compares
+the DG fields with SPEC on fixed plasma interfaces. It includes the input
+files, mesh refinement study and plotting commands for three slab experiments.
+Only this example requires a separate SPEC executable.
+
 ```bash
 JAX_PLATFORMS=cpu MPLBACKEND=Agg python -m pytest tests/src/test_integration.py
 ```
